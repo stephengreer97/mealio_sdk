@@ -73,7 +73,7 @@ mavenPublishing {
     coordinates("co.mealio", "mealio-sdk", providers.gradleProperty("mealioVersion").get())
     pom {
         name.set("Mealio Cart SDK")
-        description.set("Adds a recipe's ingredients to the user's own grocery store cart, driven by signed instructions from Mealio.")
+        description.set("The grocery cart SDK for Android recipe apps. Adds a recipe's ingredients to the user's own grocery cart at most US grocery chains.")
         inceptionYear.set("2026")
         url.set("https://developers.mealio.co")
         licenses {
