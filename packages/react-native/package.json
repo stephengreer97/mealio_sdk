@@ -1,7 +1,21 @@
 {
   "name": "@mealio/react-native-cart",
   "version": "0.6.1",
-  "description": "Mealio Cart SDK for React Native: put an Add to my grocery cart button in your app.",
+  "description": "Mealio Cart SDK for React Native and Expo. Add an Add to my grocery cart button to your recipe app, and users fill their own grocery cart at most US grocery chains.",
+  "keywords": [
+    "grocery",
+    "grocery-cart",
+    "add-to-cart",
+    "shopping-list",
+    "recipe",
+    "recipes",
+    "meal-planning",
+    "ingredients",
+    "cart",
+    "sdk",
+    "react-native",
+    "expo"
+  ],
   "license": "SEE LICENSE IN LICENSE",
   "author": "Mealio <contact@mealio.co>",
   "homepage": "https://developers.mealio.co",

@@ -1,8 +1,9 @@
 # Mealio Cart SDK
 
-Put an **Add to my grocery cart** button in your recipe app. Your users fill
-their own H-E-B, Kroger, Safeway, ALDI or Wegmans cart from your recipe without
-leaving your app.
+The grocery cart SDK for recipe and meal planning apps. Put an **Add to my
+grocery cart** button in your app, and your users fill their own grocery cart,
+at the store they already shop, without leaving your app. Works at most US
+grocery chains. Native iOS, Android, React Native and Flutter.
 
 Docs: https://developers.mealio.co
 
