@@ -332,7 +332,7 @@ Nothing is sent to Mealio.
 
 ### What the user sees
 
-- **Loading:** "Checking your {store} sign-in", then "Finding your N ingredients".
+- **Loading:** "Checking your sign-in at {store}", then "Finding your N ingredients".
 - **Sign-in:** the store's own page inside the sheet. Mealio never sees the
   password. When no flow sheet is open (you drive the core yourself), the
   sign-in opens in its own full-screen activity instead.

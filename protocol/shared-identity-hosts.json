@@ -61,8 +61,7 @@
       { "store": "wegmans", "host": "login.microsoftonline.com", "excluded": true },
       { "store": "aldi", "host": "instacart.com", "excluded": false },
       { "store": "aldi", "host": "aldi.okta.com", "excluded": false },
-      { "store": "aldi", "host": "instacart.okta.com", "excluded": false },
-      { "store": "publix", "host": "publix.okta.com", "excluded": false }
+      { "store": "aldi", "host": "instacart.okta.com", "excluded": false }
     ],
     "blockHosts": [
       { "store": "heb", "blockHosts": ["heb.com"] },

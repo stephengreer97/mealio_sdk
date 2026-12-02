@@ -147,7 +147,7 @@ you want them.
 
 ### What the user sees
 
-- **Loading:** "Checking your H-E-B sign-in", then "Finding your 6 ingredients".
+- **Loading:** "Checking your sign-in at H-E-B", then "Finding your 6 ingredients".
 - **Store sign-in**, inside the same sheet, when the store needs it: the store's
   own page in a visible `WKWebView` with "Sign in on H-E-B's own page. Mealio
   never sees your password."

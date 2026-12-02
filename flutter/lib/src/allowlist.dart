@@ -78,7 +78,6 @@ const Map<String, String> _albertsonsBanners = <String, String>{
 
 const Map<String, String> _instacartTenants = <String, String>{
   'aldi': 'aldi.us',
-  'publix': 'delivery.publix.com',
   'bristol_farms': 'shop.bristolfarms.com',
   'save_mart': 'shop.savemart.com',
   'gelsons': 'shop.gelsons.com',

@@ -980,6 +980,9 @@
         "type": "Y"
       },
       "ok": false
-    }
+    },
+    {"msg": {"type": "ALB_SESSION", "loggedIn": true, "early": true, "storeId": null}, "m": {"type": "ALB_SESSION", "eq": {"loggedIn": true, "early": true, "storeId": null}}, "ok": true},
+    {"msg": {"type": "ALB_SESSION", "loggedIn": true, "early": true}, "m": {"type": "ALB_SESSION", "eq": {"loggedIn": true, "early": true, "storeId": null}}, "ok": false},
+    {"msg": {"type": "ALB_SESSION", "loggedIn": true, "early": true, "storeId": "177"}, "m": {"type": "ALB_SESSION", "eq": {"loggedIn": true, "early": true, "storeId": null}}, "ok": false}
   ]
 }
