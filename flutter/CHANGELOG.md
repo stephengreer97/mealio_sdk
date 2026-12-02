@@ -1,3 +1,19 @@
+## 1.1.0
+
+- Drop-in list: an item missing from the add (its usual is out of stock or
+  gone, never chosen, or not at the store) must be picked or skipped before
+  Add. Until then the button reads "Review N items" and scrolls to the first
+  one. Skip and Undo on the row. Pantry, optional and remembered items are
+  exempt.
+- `CartSession`: `deselect()` records the decision; new `isDeselected`,
+  `undoDeselect`, `needsDecision`, `undecided`. `restorePicks` carries a skip
+  over without inventing one.
+- Pantry and optional items left off by default are named above Add
+  ("Not adding: salt, olive oil.") with "Add them". New
+  `CartSession.uncheckedByDefault()`.
+- 13 new strings in every strings table.
+- Clearer package descriptions and search keywords.
+
 ## 0.6.1
 
 - The sign-in step has a "Choose a different store" link. A user signed out
