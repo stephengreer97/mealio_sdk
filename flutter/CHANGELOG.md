@@ -1,3 +1,11 @@
+## 1.1.1
+
+- Sign-in wording: "Checking your sign-in at {store}" and "Sign in on the
+  store's own page. Mealio never sees your password." Reads well with long
+  store names.
+- Publix is no longer supported: removed from the store allowlist and the
+  shared sign-in hosts.
+
 ## 1.1.0
 
 - Drop-in list: an item missing from the add (its usual is out of stock or

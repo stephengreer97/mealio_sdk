@@ -2,7 +2,7 @@ name: mealio_sdk
 description: >-
   Mealio Cart SDK for Flutter, the grocery cart SDK for recipe apps. Adds a
   recipe's ingredients to the user's own grocery cart at most US grocery chains.
-version: 1.1.0
+version: 1.1.1
 homepage: https://developers.mealio.co
 repository: https://github.com/stephengreer97/mealio_sdk/tree/main/flutter
 issue_tracker: https://github.com/stephengreer97/mealio_sdk/issues
