@@ -94,7 +94,7 @@ Recipes can also send `servings` and `makeServings` to scale the cart,
 
 The button opens **one sheet** over your app and runs the whole flow in it:
 
-1. **Loading.** "Checking your H-E-B sign-in", then "Finding your 6 ingredients".
+1. **Loading.** "Checking your sign-in at H-E-B", then "Finding your 6 ingredients".
 2. **Store sign-in**, only when needed. The store's own page shows inside the
    same sheet. Mealio never sees the password.
 3. **The list.** Every ingredient, every time. The user's usual products come

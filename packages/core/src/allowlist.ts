@@ -59,7 +59,7 @@ const ALBERTSONS_BANNERS: Record<string, string> = {
 };
 
 const INSTACART_TENANTS: Record<string, string> = {
-  aldi: 'aldi.us', publix: 'delivery.publix.com', bristol_farms: 'shop.bristolfarms.com',
+  aldi: 'aldi.us', bristol_farms: 'shop.bristolfarms.com',
   save_mart: 'shop.savemart.com', gelsons: 'shop.gelsons.com', dierbergs: 'shop.dierbergs.com',
   sprouts: 'shop.sprouts.com', the_fresh_market: 'shop.thefreshmarket.com', costco_sameday: 'sameday.costco.com',
 };

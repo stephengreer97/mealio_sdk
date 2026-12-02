@@ -60,7 +60,7 @@ private val ALBERTSONS_BANNERS: Map<String, String> = linkedMapOf(
 )
 
 private val INSTACART_TENANTS: Map<String, String> = linkedMapOf(
-    "aldi" to "aldi.us", "publix" to "delivery.publix.com", "bristol_farms" to "shop.bristolfarms.com",
+    "aldi" to "aldi.us", "bristol_farms" to "shop.bristolfarms.com",
     "save_mart" to "shop.savemart.com", "gelsons" to "shop.gelsons.com", "dierbergs" to "shop.dierbergs.com",
     "sprouts" to "shop.sprouts.com", "the_fresh_market" to "shop.thefreshmarket.com", "costco_sameday" to "sameday.costco.com",
 )
