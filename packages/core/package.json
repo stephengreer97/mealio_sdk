@@ -1,6 +1,6 @@
 {
   "name": "@mealio/sdk-core",
-  "version": "0.6.1",
+  "version": "1.1.0",
   "description": "Core of the Mealio Cart SDK, the grocery cart SDK for recipe and meal planning apps. Protocol types, signature checks, allowlist and the relay loop.",
   "keywords": [
     "grocery",
