@@ -46,6 +46,15 @@ final class FakeMealioTests: XCTestCase {
     }
 
     @MainActor
+    private func waitFor(_ ready: () -> Bool) async throws {
+        for _ in 0..<300 {
+            if ready() { return }
+            try await Task.sleep(nanoseconds: 10_000_000)
+        }
+        XCTFail("timed out")
+    }
+
+    @MainActor
     func testLoadsWithTheTestKeyOnlyWhenAskedADefaultClientRefusesTheFakesEnvelopes() async throws {
         let fake = FakeMealio(script: script())
         XCTAssertEqual(Array(FakeMealio.testKeys.keys), ["ktest"])
@@ -436,7 +445,7 @@ final class FakeMealioTests: XCTestCase {
         let client = try XCTUnwrap(fake).client()
         let recipe = self.recipe
         let p = Task { await fakeCodeOf { try await client.prepareCart(recipe: recipe) } }
-        try await tick()
+        try await waitFor { fake?.requests.isEmpty == false }
         XCTAssertEqual(fake?.requests.map(\.kind), [.prepare])
         fake = nil
         let got = await p.value
